@@ -45,8 +45,20 @@ Created calculated fields for metrics like Total Revenue , Total orders , Avg ra
 𖧹 Exploratory Analysis:
 Examined sales trends over time, identified top-performing products, and analyzed customer purchase patterns.
 
+𖧹 Insights generated :
+Track revenue growth & seasonality
+High-performing categories and products
+Spending behavior by payment mode
+Identifies loyal customers driving revenue
+Supports and provide actionable insights for data-driven marketing and retention strategies.Seller activity trends
 
-Project dashboard :
+Recommendation:
+The analysis identified top revenue-generating categories, showed that higher-rated products sold better, and helped stakeholders to make better decisions on promotions, sellers, and product strategy.
+Campaigns around seasonal peaks, ensuring inventory and budgets focus on high-demand periods.
+Prioritize top categories/products with better placements and bundle offers to increase average order value. 
+Tailor discounts by payment mode (e.g., UPI/cashback vs card offers) to improve conversion.
+Run loyalty + win-back campaigns for repeat customers and align seller incentives to maintain consistent seller activity and availability
+
 
 Role as a Data analyst :
 •	To Extract and prepare the data for analysis.
@@ -77,6 +89,10 @@ SQl Analysis :
 6)    Do customer reviews and ratings help products sell more or perform better on the platform?
       <img width="1432" height="458" alt="image" src="https://github.com/user-attachments/assets/b610eba2-d4a8-4c3b-a0e3-8873a72f8601" />
 
+
+Power BI Dashboard 
+
+<img width="1905" height="1025" alt="image" src="https://github.com/user-attachments/assets/305908b4-64fb-4973-8613-7461ba600272" />
 
 
 
