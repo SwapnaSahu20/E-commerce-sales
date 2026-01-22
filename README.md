@@ -1,6 +1,7 @@
 •	Project Overview:
 
-In e-commerce, analytics is essential for informed decision-making and strategy optimization. By analyzing data from website traffic, customer interactions, and transactions, businesses gain insights into consumer behavior and market trends. Metrics like CLV, conversion rates, AOV, and product performance help personalize marketing, optimize pricing, and streamline inventory. SQL analytics techniques identify demand patterns, cross-selling opportunities, and seller performance, driving operational efficiency and sustainable growth in a competitive market<img width="12808" height="105" alt="image" src="https://github.com/user-attachments/assets/27a6fcc0-d0b5-4e8f-9813-3adee15ab3be" />
+• Problem statement: 
+In e-commerce, analytics is essential for informed decision-making and strategy optimization. By analyzing data from website traffic, customer interactions, and transactions, businesses gain insights into consumer behavior and market trends. Metrics like CLV, conversion rates, AOV, and product performance help personalize marketing, optimize pricing, and streamline inventory. SQL analytics techniques identify demand patterns, cross-selling opportunities, and seller performance, driving operational efficiency and sustainable growth in a competitive market<img .
 
 • Objective:
 This project serves as a comprehensive introduction to SQL for data analysts, covering database setup, data cleaning, exploratory data analysis, and business-driven SQL queries. The findings from this project can help drive business decisions by understanding sales patterns, customer behavior, and product performance.
@@ -52,6 +53,14 @@ Role as a Data analyst :
 •	To Perform  data analysis in SQL to  find out the revenue over time , identify top product categories , payment method , track active seller , relationship between rating and sales .
 •	Build detailed reports in PowerBI to visualize revenue trends, product performance, seller activity, and the impact of customer reviews.
 •	Derive insights that informed decision-making, such as identifying high-performing products and customers.
+
+SQl Analysis :
+1) How much total money has the platform made so far, and how has it changed over time?
+2)  Which product categories are the most popular, and how do their sales numbers compare?
+3)   What is the average amount spent per order
+4)   How many active sellers are there on the platform, and does this number go up or down over time?
+5)   Which products sell the most, and how have their sales changed over time?
+6)    Do customer reviews and ratings help products sell more or perform better on the platform?
 
 
 
