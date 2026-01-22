@@ -56,11 +56,26 @@ Role as a Data analyst :
 
 SQl Analysis :
 1) How much total money has the platform made so far, and how has it changed over time?
-2)  Which product categories are the most popular, and how do their sales numbers compare?
-3)   What is the average amount spent per order
-4)   How many active sellers are there on the platform, and does this number go up or down over time?
+ <img width="632" height="221" alt="image" src="https://github.com/user-attachments/assets/a04549ad-8607-4f8c-af01-2c74670f6d00" />
+
+ <img width="1002" height="431" alt="image" src="https://github.com/user-attachments/assets/d27766e5-0396-4e79-9e7e-672541050ab6" />
+
+
+2)  Which product categories are the most popular.
+
+   <img width="1335" height="272" alt="image" src="https://github.com/user-attachments/assets/215ff24b-6ead-4a2f-86d5-33ee953f23aa" />
+
+3)   What is the average amount spent per order.
+    <img width="982" height="318" alt="image" src="https://github.com/user-attachments/assets/a73b9965-d08c-4a8c-8762-61b13f82d6c3" />
+
+4)   How many active sellers are there on the platform.
+     <img width="665" height="228" alt="image" src="https://github.com/user-attachments/assets/a4b54e1c-88cb-433d-937e-9974192420aa" />
+
 5)   Which products sell the most, and how have their sales changed over time?
+    <img width="1371" height="502" alt="image" src="https://github.com/user-attachments/assets/dbd33a96-1d82-4d61-b0d1-ea73f71e71d2" />
+
 6)    Do customer reviews and ratings help products sell more or perform better on the platform?
+      <img width="1432" height="458" alt="image" src="https://github.com/user-attachments/assets/b610eba2-d4a8-4c3b-a0e3-8873a72f8601" />
 
 
 
