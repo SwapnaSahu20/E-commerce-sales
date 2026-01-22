@@ -3,7 +3,7 @@
 In e-commerce, analytics is essential for informed decision-making and strategy optimization. By analyzing data from website traffic, customer interactions, and transactions, businesses gain insights into consumer behavior and market trends. Metrics like CLV, conversion rates, AOV, and product performance help personalize marketing, optimize pricing, and streamline inventory. SQL analytics techniques identify demand patterns, cross-selling opportunities, and seller performance, driving operational efficiency and sustainable growth in a competitive market<img width="12808" height="105" alt="image" src="https://github.com/user-attachments/assets/27a6fcc0-d0b5-4e8f-9813-3adee15ab3be" />
 
 • Objective:
-This executive summary highlights key revenue, customer loyalty, product performance, and ratings impact, enabling stakeholders to make quick, data-driven decision making.
+This project serves as a comprehensive introduction to SQL for data analysts, covering database setup, data cleaning, exploratory data analysis, and business-driven SQL queries. The findings from this project can help drive business decisions by understanding sales patterns, customer behavior, and product performance.
 
 • Project Structure:
 
@@ -27,12 +27,14 @@ This executive summary highlights key revenue, customer loyalty, product perform
   • Sellers : seller_id ,seller_zip_code_prefix ,seller_city , seller_state
 
 
-•  Tools
+•  Tools : 
 •	Microsoft Excel - Data Cleaning & Transformation
 •	MySQL - Data Analysis
 •	PowerBI- Creating Dashboards, Data Visualization
 
-Process:
+Data Preparation :
+𖧹 Data Loading : Data has been loaded in Power BI .
+
 𖧹 Data Cleaning:
 Ensured consistency in date formatting and checked for missing , NULL or duplicate entries.
 
@@ -41,6 +43,21 @@ Created calculated fields for metrics like Total Revenue , Total orders , Avg ra
 
 𖧹 Exploratory Analysis:
 Examined sales trends over time, identified top-performing products, and analyzed customer purchase patterns.
+
+
+Project dashboard :
+
+Role as a Data analyst :
+•	To Extract and prepare the data for analysis.
+•	To Perform  data analysis in SQL to  find out the revenue over time , identify top product categories , payment method , track active seller , relationship between rating and sales .
+•	Build detailed reports in PowerBI to visualize revenue trends, product performance, seller activity, and the impact of customer reviews.
+•	Derive insights that informed decision-making, such as identifying high-performing products and customers.
+
+
+
+
+
+
 
 
 
